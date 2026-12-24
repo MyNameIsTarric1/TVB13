@@ -1,0 +1,15 @@
+{
+  "name": "missione-natale",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=game.js",
+    "dev": "esbuild src/main.js --bundle --format=iife --target=es2020 --outfile=game.js --servedir=. --watch"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/berkshire-swash": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
